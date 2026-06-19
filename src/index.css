@@ -1,0 +1,28 @@
+body {
+  background: #2f2f2f;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 500px;
+  margin: 50px auto;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.task {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
